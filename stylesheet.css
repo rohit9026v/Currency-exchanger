@@ -1,0 +1,122 @@
+html{
+    font-size: 62.5%;
+}
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+    background-color: #f4e4ba;
+    display: grid;
+    place-items: center;
+}
+
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    height: 40rem;
+    width: 40rem;
+    background-color: white;
+    border-radius: 1.5rem;  
+}
+
+h2{
+    font-size: 2rem;
+    padding-top: 2rem;
+    text-align: center;
+}
+
+.amt{
+    font-size: 1.5rem;
+}
+
+.input{
+    padding-top: 2rem;
+    padding-left: 3rem;
+}
+
+#amount{
+    height: 3rem;
+    width: 34rem;
+    border-radius: 5px;
+    border: 0.5px solid gray;
+    outline: none;
+}
+
+.container{
+    height: 2rem;
+    width: 9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    border: 1px solid grey;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+
+}
+
+
+
+
+.arrow{
+    height: 2rem;
+   
+}
+
+.outter-wrapper{
+    margin-top: 5rem;
+    display: flex;
+    flex-wrap: nowrap;
+   align-items: center;
+    justify-content: space-around;
+    height: 5rem;
+    user-select: none;
+}
+
+
+.flag{
+    height: 2rem;
+}
+
+.ddmenu{
+    border: none;
+    outline: none;
+    user-select: none;
+}
+
+.msg{
+    height: 2rem;
+    font-size: 1.5rem;
+    margin-top: auto;  
+    margin-left: 4rem;
+    margin-bottom: 1rem;  
+    user-select: none;
+}
+
+
+
+.button-container{
+    height: 4rem ;
+    margin-bottom: 5rem;
+    align-self: center;
+}    
+
+#convert{
+    background-color: #af4d98;
+    width: 34rem;
+    height: 4rem;
+    border-radius: 1rem;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    border: none;
+    user-select: none;
+}

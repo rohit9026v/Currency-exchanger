@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div class="wrapper">
+        <h2>Currency Converter</h2>
+        <div class="input">
+            <p class="amt" id="amt">Enter Amount:-</p>
+            <input type="number" id="amount" placeholder="Enter Your Amount Here">
+        </div>
+        <div class="outter-wrapper">    
+            <div class="exchange-wrapper">
+                    <p>From</p>
+                    <div class="container">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="USD" class="flag">
+                        <div class="dropdown">
+                            <select class="ddmenu" name="from" id="from">
+                            </select>
+                        </div>
+                    </div>
+            </div> 
+            <div class="arrow-wrapper">     
+                <img src="arrow.svg" alt="arrow" class="arrow">
+            </div>  
+            <div class="exchange-wrapper">    
+                    <p>To</p>
+                    <div class="container">
+                        <img src="https://flagsapi.com/IN/flat/64.png" alt="INR" class="flag">
+                        <div class="dropdown">
+                            <select class="ddmenu" name="to" id="to">
+                            </select>
+                        </div>
+                    </div>
+            </div>
+        </div>
+            <div class="msg">
+                <p id="msg">1USD = 90INR</p>
+            </div>
+            <div class="button-container">
+                <button type="button" id="convert">Get Exchange Rate</button>
+            </div>
+    </div>
+    <script src="code.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
