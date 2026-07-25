@@ -6,7 +6,7 @@ A modern and responsive Currency Converter web application built using **HTML, C
 
 ## 🚀 Live Demo
 
-🔗 https://your-vercel-link.vercel.app
+🔗 https://currency-exchanger-seven.vercel.app
 
 ---
 
